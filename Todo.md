@@ -1,3 +1,0 @@
-## Todo
-
-* Set-up GCP
