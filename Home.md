@@ -2,4 +2,4 @@
 
 ### Documentations
 
-* [API](/api)
+* [API](https://github.com/eggnest-team/eggnest-team.github.io/wiki/API)
