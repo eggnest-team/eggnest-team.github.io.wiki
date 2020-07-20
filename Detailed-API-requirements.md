@@ -1,20 +1,24 @@
 Prioritize API
 
 **API**: Get Store
-**Parameter**: store name (it can be the hostname of the e-commerce).
-**Return **data: {
- Store:
- Coupons:
- biggestDiscountCoupon
-}
+
+**Parameter**: store name (it can be the hostname of the e-commerce)
+
+**return**:  Store, Coupons, biggestDiscountCoupon
+
+***
+
 
 **API**: Login
-**Parameter**: 
-Email
-Password
+
+**Parameter**: Email and Password
+
+**return**: User object
+
+***
 
 **API**: Get all stores
+
 **Parameter**: none
-**Return **data: {
- Stores: <Array>
-}
+
+**Return**: Stores - array
