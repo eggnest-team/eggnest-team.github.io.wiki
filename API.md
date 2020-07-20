@@ -17,11 +17,11 @@ AUTHORIZATION Bearer Token
 
 curl --location --request POST 'localhost:9000/stores' \
 --data-raw '{
-	"data": {
+    "data": {
         "name": "AAAA",
-		"url": "https://google.com",
-		"avatar": "AAAA"
-	}
+        "url": "https://google.com",
+        "avatar": "AAAA"
+    }
 }'
 ```
 
@@ -43,12 +43,12 @@ curl --location --request POST 'localhost:9000/stores/032917ac-c8b8-11ea-bd89-02
 ```
 curl --location --request POST 'localhost:9000/users' \
 --data-raw '{
-	"data": {
+    "data": {
         "email": "a@b.com",
-		"firstname": "AAAA",
-		"lastname": "AAAA",
+        "firstname": "AAAA",
+        "lastname": "AAAA",
         "password": "asdqweasdqwe"
-	}
+    }
 }'
 ```
 
